@@ -1,0 +1,17 @@
+sklad.db
+sklad.db-wal
+sklad.db-shm
+*.db
+*.db-wal
+*.db-shm
+backups/
+__pycache__/
+*.pem
+*.key
+.env
+# static/vendor/*.js и шрифты можно не хранить в репозитории, но SHA384SUMS — храните
+
+.DS_Store
+*.log
+.venv/
+.env.*
